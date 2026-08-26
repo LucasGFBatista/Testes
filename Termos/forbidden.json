@@ -1,0 +1,15 @@
+[
+        "incoterms",
+        "EXW", "EX WORKS",
+        "FCA", "FREE CARRIER",
+        "FAS", "FREE ALONGSIDE SHIP",
+        "FOB", "FREE ON BOARD",
+        "CPT", "CARRIAGE PAID TO",
+        "CIP", "CARRIAGE AND INSURANCE PAID TO",
+        "CFR", "COST AND FREIGHT",
+        "CIF", "COST INSURANCE AND FREIGHT",
+        "DAP", "DELIVERED AT PLACE",
+        "DPU", "DELIVERED AT PLACE UNLOADED",
+        "DDP", "DELIVERED DUTY PAID"
+
+]
